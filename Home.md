@@ -1,5 +1,7 @@
 Welcome to the ukmarsbot wiki!
 
+[[images/logo-400px.png|UKMARS]]
+
 # ukmarsbot
 
 __A simple beginner's multi purpose robot platform__
