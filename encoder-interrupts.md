@@ -1,22 +1,24 @@
 ## Interrupts
 
-Among the many sources of interrupts on the ATMega328p, two are particularly interesting when you ant to interface encoders. These are INT0 and INT1. Each has a dedicated pin on the processor and each has a separate interrupt service vector. This means that the interrupt service can respond quickly to the specific pin without having to waste time working out which pin caused the change.
+Among the many sources of interrupts on the ATMega328p, two are particularly interesting when you want to interface encoders. These are INT0 and INT1. Each has a dedicated pin on the processor and each has a separate interrupt service vector. This means that the interrupt service can respond quickly to the specific pin without having to waste time working out which pin caused the change.
 
-Each of these pins can be programmed to generate an interrupt when there is a logical change on the pin. The encoders attached to the motors generate a series of pulses that change state 12 times for every rotation of the motor. By using the INT0 and INT1 interrupts, the processor can keep a count of hose changes and so measure the speed of rotation and the distance travelled by the robot.
+Each of these pins can be programmed to generate an interrupt when there is a logical change on the pin. The encoders attached to the motors generate a series of pulses that change state 12 times for every rotation of the motor. By using the INT0 and INT1 interrupts, the processor can keep a count of those changes and so measure the speed of rotation and the distance travelled by the robot.
 
 
 ## Setting up the processor
 
-The ATMega328p can generate interrupt as a result of changes of state on two of its pins:
+The ATMega328p  used in the Arduino nano has INT0 and INT1 connected to two of the digital pins:
 
    PD2 for INT0  - Arduino Digital Pin 2
    PD3 for INT1  - Arduino Digital Pin 3
 
-The INT0 and INT1 interrupts can be triggered by a change in state on the corresponding pin. This action is set up by writing bits to the External Interrupt Control Register A  (```EICRA```).
+To tell the processor to generate interrupts when these pins change state, values must be written to particular bits in the External Interrupt Control Register A  (```EICRA```) and the External Interrupt Mask egister (```EIMSK```).
 
-###The EICRA
+### The EICRA
 
-The External Interrupt 0 is activated by the external pin INT0 if the corresponding interrupt mask is set and interrupts are enabled. The level and edges on the external INT0 pin that activate the interrupt are defined as
+For each of the pin change interrupts, the processor must be told what kind of change can generate an interrupt. The bits that control these settings are found in the External Interrupt Control Register A  (```EICRA```).
+
+The External Interrupt 0 is activated by the external pin INT0 if the corresponding interrupt mask is set and global interrupts are enabled. The level and edges on the external INT0 pin that activate the interrupt are defined as
 
 |ISC01|ISC00|Description|
 |:---:|:---:|:---|
@@ -26,7 +28,7 @@ The External Interrupt 0 is activated by the external pin INT0 if the correspond
 |  1  |   1  |Rising Edge of INT0 generates interrupt|
 
 
-The External Interrupt 1 is activated by the external pin INT1 if the corresponding interrupt mask is set and interrupts are enabled. The level and edges on thexternal INT1 pin that activate the interrupt are defined as
+The External Interrupt 1 is activated by the external pin INT1 if the corresponding interrupt mask is set and global interrupts are enabled. The level and edges on thexternal INT1 pin that activate the interrupt are defined as
 
 |ISC11|ISC10|Description|
 |:---:|:---:|:---|
@@ -35,8 +37,11 @@ The External Interrupt 1 is activated by the external pin INT1 if the correspond
 |  1  |   0  |Falling Edge of INT1 generates interrupt|
 |  1  |   1  |Rising Edge of INT1 generates interrupt|
 
+To respond to changes from the motor encoders, the proper setting is for any logical change.
 
-To enable these interrupts, bits must be set in the external interrupt mask register EIMSK
+### The EIMSK
+
+A single register in the processor holds bits that enable and disable the various sources of interrupts. To enable these pin change interrupts, two bits in this register must be set.
 
 ```EIMSK:INT0``` (bit 0) enables the INT0 external interrupt
 ```EIMSK:INT1``` (bit 1) enables the INT1 external interrupt
@@ -45,10 +50,13 @@ To enable these interrupts, bits must be set in the external interrupt mask regi
 
 It may have seemed complicated to perform all this configuration but in reality it needs only a few of lines of code:
 
-    EICRA |= (0 << ISC01) | (1 << ISC00);   // logical change on INT0
-    EIMSK |= (1 << INT0);                   // Enable the INT0 interrupt
-    EICRA |= (0 << ISC11) | (1 << ISC10);   // logical change on INT1
-    EIMSK |= (1 << INT1);                   // Enable the INT1 interrupt
+    bitClear(EICRA, ISC01);                 // logical change on INT0
+    bitSet(EICRA, ISC00);
+    bitClear(EICRA, ISC10);                 // logical change on INT1
+    bitSet(EICRA, ISC11);
+    bitset(EIMSK,INT0);                     // enable INT0 interrupt
+    bitset(EIMSK,INT1);                     // enable INT1 interrupt
+
 
 ## Interrupt Service Routines
 
@@ -66,10 +74,10 @@ If there is no code in the ISR, the processor will clear the interrupt state and
 
 ## Servicing the Encoders
 
-Each of the robot's encoders behaves the same way. Two pins are used on the processor. One has the combined pulse signal from the XOR gate and is connected to one of the interrupt pins, INT0 or INT1. The other signal is connected to another pin so that the ISR can examine it and work out whether the motor has turned and in what direction. Both ISRs have essentially the same code but operate on different pins. here are the complete ISRs:
+Each of the robot's encoders behaves the same way. Two pins are used on the processor. One has the combined pulse signal from the XOR gate and is connected to one of the interrupt pins, INT0 or INT1. The other signal is connected to another pin so that the ISR can examine it and work out whether the motor has turned and in what direction. Both ISRs have essentially the same code but operate on different pins. Here are the complete ISRs:
 
-    int encoderLeftCount;
-    int encoderRightCount;
+    volatile int encoderLeftCount;
+    volatile int encoderRightCount;
 
     ISR(INT0_vect) {
       static bool oldA = 0;
@@ -91,6 +99,9 @@ Each of the robot's encoders behaves the same way. Two pins are used on the proc
       oldB = newB;
     }
 
-The code is a little hard to understand but it is written to execute as fast as possible. On a 16MHz Arduino, each function will take 3 microseconds to execute so it should be possible to respond to quite high pulse rates without getting the processor bogged down.
+The code may be a little hard to understand but it is written to execute as fast as possible. On a 16MHz Arduino, each function will take 3 microseconds to execute so it should be possible to respond to quite high pulse rates without getting the processor bogged down.
+
+Note the use of ```digitalReadFast()``` to read the pin state. This is much quicker than the built-in digitlRead() function.
+
 
 
