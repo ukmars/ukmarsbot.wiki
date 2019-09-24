@@ -4,6 +4,17 @@
 1. [ ] [What is UKMARSBOT?](What-Is-UKMARSBOT)
 1. [ ] [Getting Started](Getting-Started)
 
+**Building Guide**
+1. [ ] [Tools and Materials](Tools-And-Materials)
+1. [ ] [Assemble the main board](Assemble-Main-Board)
+1. [ ] [Assemble the basic line sensor](Assemble-Basic-Line-Sensor)
+1. [ ] [Assemble the basic wall sensor](Assemble-Basic-Wall-Sensor)
+1. [ ] [Choosing motors](Choosing-Motors)
+1. [ ] [Choosing batteries](Choosing-Batteries)
+1. [ ] [Mounting the motors](Mounting-Motors)
+1. [ ] [Mounting sensor boards](Mounting-Sensors)
+1. [ ] [Mounting the battery](Mounting-Batteries)
+
 **Reference Pages**
 1. [ ] [Main board](Main-Board)
 1. [ ] [Motor driver](Motor-Driver)
@@ -13,6 +24,7 @@
 1. [ ] [Wall sensor advanced](Wall-Sensor-Advanced)
 
 **Troubleshooting**
+1. [ ] [Initial tests](Initial-Tests)
 1. [ ] [Troubleshooting](Troubleshooting)
 
 **Developer Notes**
