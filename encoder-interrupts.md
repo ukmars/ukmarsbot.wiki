@@ -9,8 +9,8 @@ Each of these pins can be programmed to generate an interrupt when there is a lo
 
 The ATMega328p  used in the Arduino nano has INT0 and INT1 connected to two of the digital pins:
 
-   PD2 for INT0  - Arduino Digital Pin 2
-   PD3 for INT1  - Arduino Digital Pin 3
+>    PD2 for INT0  - Arduino Digital Pin 2<br />
+>    PD3 for INT1  - Arduino Digital Pin 3
 
 To tell the processor to generate interrupts when these pins change state, values must be written to particular bits in the External Interrupt Control Register A  (```EICRA```) and the External Interrupt Mask egister (```EIMSK```).
 
