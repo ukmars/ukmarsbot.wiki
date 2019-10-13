@@ -1,7 +1,8 @@
 
 <p align="center">
-  <img src="https://github.com/ukmars/ukmarsbot/wiki/images/logo-400px.png?raw=true" alt="UKMARS# "/><br>
+  <img src="images/logo-400px.png?raw=true" alt="UKMARS#"/><br>
 </p>
+
 <h1 align = "center">Welcome to the ukmarsbot wiki!</h1>
 
 __UKMARSBOT is a simple beginner's multi purpose robot platform__
