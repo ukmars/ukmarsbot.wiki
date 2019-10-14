@@ -80,28 +80,32 @@ Each of the robot's encoders behaves the same way. Two pins are used on the proc
     volatile int encoderRightCount;
 
     ISR(INT0_vect) {
-      static bool oldA = 0;
       static bool oldB = 0;;
-      bool newB = digitalReadFast(encoderLeftPinB);
-      bool newA = digitalReadFast(encoderLeftPinAxB) ^ newB;
-      encoderLeftCount += (oldA ^ newB) - (newA ^ oldB);
-      oldA = newA;
+      bool newB = bool(digitalReadFast(encoderLeftPinB));
+      bool newA = bool(digitalReadFast(encoderLeftPinAxB)) ^ newB;
+      if(newA == oldB){
+        encoderLeftCount++;
+      } else {
+        encoderLeftCount--;
+      }
       oldB = newB;
     }
 
     ISR(INT1_vect) {
-      static bool oldA = 0;
       static bool oldB = 0;;
-      bool newB = digitalReadFast(encoderRightPinB);
-      bool newA = digitalReadFast(encoderRightPinAxB) ^ newB;
-      encoderRight += (oldA ^ newB) - (newA ^ oldB);
-      oldA = newA;
+      bool newB = bool(digitalReadFast(encoderRightPinB));
+      bool newA = bool(digitalReadFast(encoderRightPinAxB)) ^ newB;
+      if(newA == oldB){
+        encoderRightCount++;
+      } else {
+        encoderRightCount--;
+      }
       oldB = newB;
     }
 
-The code may be a little hard to understand but it is written to execute as fast as possible. On a 16MHz Arduino, each function will take 3 microseconds to execute so it should be possible to respond to quite high pulse rates without getting the processor bogged down.
+The code may be a little hard to understand but it is written to execute as fast as possible. On a 16MHz Arduino, each function will takes about 2.33 microseconds to execute so it should be possible to respond to quite high pulse rates without getting the processor bogged down.
 
-Note the use of ```digitalReadFast()``` to read the pin state. This is much quicker than the built-in digitlRead() function.
+Note the use of ```digitalReadFast()``` to read the pin state. This is much quicker than the built-in digitalRead() function but the implementation is a bit broken and the result needs casting to a boolean.
 
 
 
