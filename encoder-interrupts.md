@@ -103,9 +103,9 @@ Each of the robot's encoders behaves the same way. Two pins are used on the proc
       oldB = newB;
     }
 
-The code may be a little hard to understand but it is written to execute as fast as possible. On a 16MHz Arduino, each function will takes about 2.33 microseconds to execute so it should be possible to respond to quite high pulse rates without getting the processor bogged down.
+The code may be a little hard to understand but it is written to execute as fast as possible. On a 16MHz Arduino, each function will takes about 2.3 microseconds to execute so it should be possible to respond to quite high pulse rates without getting the processor bogged down.
 
-Note the use of ```digitalReadFast()``` to read the pin state. This is much quicker than the built-in digitalRead() function but the implementation is a bit broken and the result needs casting to a boolean.
+Note the use of ```digitalReadFast()``` to read the pin state. This is much quicker than the built-in digitalRead() function but the implementation is a bit broken and the result needs casting to a boolean. If the standard digitalRead() function is used instead, each interrupt will take 10us to execute. That is four times as long.
 
 
 
