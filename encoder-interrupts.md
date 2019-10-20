@@ -9,8 +9,8 @@ Each of these pins can be programmed to generate an interrupt when there is a lo
 
 The ATMega328p  used in the Arduino nano has INT0 and INT1 connected to two of the digital pins:
 
-   PD2 for INT0  - Arduino Digital Pin 2
-   PD3 for INT1  - Arduino Digital Pin 3
+>    PD2 for INT0  - Arduino Digital Pin 2<br />
+>    PD3 for INT1  - Arduino Digital Pin 3
 
 To tell the processor to generate interrupts when these pins change state, values must be written to particular bits in the External Interrupt Control Register A  (```EICRA```) and the External Interrupt Mask egister (```EIMSK```).
 
@@ -80,28 +80,32 @@ Each of the robot's encoders behaves the same way. Two pins are used on the proc
     volatile int encoderRightCount;
 
     ISR(INT0_vect) {
-      static bool oldA = 0;
       static bool oldB = 0;;
-      bool newB = digitalRead(encoderLeftPinB);
-      bool newA = digitalRead(encoderLeftPinAxB) ^ newB;
-      encoderLeftCount += (oldA ^ newB) - (newA ^ oldB);
-      oldA = newA;
+      bool newB = bool(digitalReadFast(encoderLeftPinB));
+      bool newA = bool(digitalReadFast(encoderLeftPinAxB)) ^ newB;
+      if(newA == oldB){
+        encoderLeftCount++;
+      } else {
+        encoderLeftCount--;
+      }
       oldB = newB;
     }
 
     ISR(INT1_vect) {
-      static bool oldA = 0;
       static bool oldB = 0;;
-      bool newB = digitalRead(encoderRightPinB);
-      bool newA = digitalRead(encoderRightPinAxB) ^ newB;
-      encoderRight += (oldA ^ newB) - (newA ^ oldB);
-      oldA = newA;
+      bool newB = bool(digitalReadFast(encoderRightPinB));
+      bool newA = bool(digitalReadFast(encoderRightPinAxB)) ^ newB;
+      if(newA == oldB){
+        encoderRightCount++;
+      } else {
+        encoderRightCount--;
+      }
       oldB = newB;
     }
 
-The code may be a little hard to understand but it is written to execute as fast as possible. On a 16MHz Arduino, each function will take 3 microseconds to execute so it should be possible to respond to quite high pulse rates without getting the processor bogged down.
+The code may be a little hard to understand but it is written to execute as fast as possible. On a 16MHz Arduino, each function will takes about 2.3 microseconds to execute so it should be possible to respond to quite high pulse rates without getting the processor bogged down.
 
-
+Note the use of ```digitalReadFast()``` to read the pin state. This is much quicker than the built-in digitalRead() function but the implementation is a bit broken and the result needs casting to a boolean. If the standard digitalRead() function is used instead, each interrupt will take 10us to execute. That is four times as long.
 
 
 
