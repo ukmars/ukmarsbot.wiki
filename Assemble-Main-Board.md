@@ -1,14 +1,20 @@
-#UKMARSBOT assembly details:
+# UKMARSBOT assembly details:
 
-##Main PCB assembly
+## Main PCB assembly
 
-This is the main printed circuit board top and bottom:</P>
+This is the main printed circuit board top and bottom:
 
-![](images/pcbtop.jpg =300x300)
+![](images/pcbtop.jpg)
+
 ![](images/blank.jpg =20x100)
+
 ![](images/pcbbottom.jpg =300x300)</P>
 
-####BUILD SEQUENCE
+
+![](images/logo-400px.png?raw=true)
+
+
+#### BUILD SEQUENCE
 
 1. Solder in resistors R1 to R6 </P>
 ![](images/r1tor6.jpg =600x100)</P>
