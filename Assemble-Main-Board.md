@@ -6,7 +6,7 @@ This is the main printed circuit board top and bottom:
 
 ![](images/pcbtop.jpg)
 
-![](images/pcbbottom.jpg ="300")
+![](images/pcbbottom.jpg|width=300px)
 
 #### BUILD SEQUENCE
 
