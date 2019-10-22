@@ -1,7 +1,7 @@
 **Getting Started Pages**
 
 1. [x] [Home](https://github.com/ukmars/ukmarsbot/wiki)
-1. [ ] [What is UKMARSBOT?](What-Is-UKMARSBOT)
+1. [x] [What is UKMARSBOT?](What-Is-UKMARSBOT)
 1. [ ] [Getting Started](Getting-Started)
 
 **Building Guide**
