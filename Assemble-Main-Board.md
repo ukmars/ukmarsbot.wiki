@@ -1,10 +1,15 @@
 #UKMARSBOT assembly details:
+
 ##Main PCB assembly
+
 This is the main printed circuit board top and bottom:</P>
+
 ![](images/pcbtop.jpg =300x300)
 ![](images/blank.jpg =20x100)
 ![](images/pcbbottom.jpg =300x300)</P>
+
 ####BUILD SEQUENCE
+
 1. Solder in resistors R1 to R6 </P>
 ![](images/r1tor6.jpg =600x100)</P>
 It is helpful if you put all of these resistors in place from the top of the board before you start to solder, as this will avoid you getting solder into the PCB holes next to the one you are soldering in. Check that you have the correct value resistors in each place before you solder them in. You may want to hold these resistors in place with some blu tack so that they do not fall out while you solder them on the bottom side of the board.
