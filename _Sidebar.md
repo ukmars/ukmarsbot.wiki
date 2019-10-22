@@ -1,12 +1,12 @@
 **Getting Started Pages**
 
-1. [ ] [Home](https://github.com/ukmars/ukmarsbot/wiki)
+1. [x] [Home](https://github.com/ukmars/ukmarsbot/wiki)
 1. [ ] [What is UKMARSBOT?](What-Is-UKMARSBOT)
 1. [ ] [Getting Started](Getting-Started)
 
 **Building Guide**
 1. [ ] [Tools and Materials](Tools-And-Materials)
-1. [ ] [Assemble the main board](Assemble-Main-Board)
+1. [x] [Assemble the main board](Assemble-Main-Board)
 1. [ ] [Assemble the basic line sensor](Assemble-Basic-Line-Sensor)
 1. [ ] [Assemble the basic wall sensor](Assemble-Basic-Wall-Sensor)
 1. [ ] [Choosing motors](Choosing-Motors)
