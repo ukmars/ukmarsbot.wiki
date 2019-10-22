@@ -1,4 +1,4 @@
-#Motor Drive
+## Motor Drive
 
 DC motors like those used on the UKMARSBOT are very common and apparently simple to drive. Apply a voltage to the terminals and the motor spins. Reverse the connections and the motor spins the other way. Higher voltages make the motor spin faster. What could be easier? Well, it will help to understand a little more about the motors and the way that computers can generate drive signals.
 
