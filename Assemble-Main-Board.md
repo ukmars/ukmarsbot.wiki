@@ -21,14 +21,17 @@ Do not worry if the ends of the resistors at the back edge of the board short ou
 3. Then solder in the single row 15-way Arduino socket on the side of the motors – take care to connect all 15 pins and inspect it after soldering. A good tip is to solder just the 2 end pins first then check that it is fully seated and upright before soldering in the other 13 pins.<br />
 ![](images/socket15way.jpg )
 
-4. Solder in the IC 74LS86N checking that the dot in the plastic by pin 1 and the notch at the end of the IC are at the end closest to resistors R7 and R8. You may need to bend the pins slightly inwards before it will go in smoothly<br />
-![](images/ic74ls86n.jpg )<br />
+4. Solder in the IC 74LS86N checking that the dot in the plastic by pin 1 and the notch at the end of the IC are at the end closest to resistors R7 and R8. You may need to bend the pins slightly inwards before it will go in smoothly.<br />
 Then put ceramic disc capacitor c1 in between the IC and resistor R8. You may need to allow enough length in the leads so that it can bend partly over R7 and R8 so that it stays below the level of the top of the Arduino connector.<br />
-![](images/ceramiccapacitor.jpg )
+![](images/ic74ls86n.jpg )
+![](images/blank.jpg )
+![](images/ceramiccapacitor.jpg )<br />
 
 5. Solder in the other 15 pin Arduino connector making sure it is fully seated and upright.
-![](images/second15way.jpg )<br />
+<br />
 Then solder in the tactile switch S2 – It should only fit one way – and then the 4-way DIPs switch S4<br />
+![](images/second15way.jpg )
+![](images/blank.jpg )
 ![](images/switchs2s4.jpg )
 
 6. Add the two 6-way pin header connectors for the motors and the 14-way connector for the sensors. Placing the PCB down on a flat surface will help to get them seated fully while you solder these and the next ones in. You can either use pin headers (cut to length from a 36-way strip) or single row sockets as used for the Arduino (also cut to length from a 15-way item). If you are not using encoders on the motors you only need two 2-way headers soldered into the holes adjacent to where it says M1 and M2
@@ -41,8 +44,9 @@ Then solder in the tactile switch S2 – It should only fit one way – and then
 9. If your motor driver board or Arduino Nano does not have the headers soldered onto them do this now. Make sure that the short side of the pins are soldered onto the top side of the boards so that the black spacer and long pins are on the rear side of the board where there are no components.
 
 10. Solder the motor driver board onto the main PCB so that the yellow tantalum capacitor on the motor driver board is at the end closest to where the Arduino Nano will be.<br />
-![](images/motordriverboard.jpg)<br />
-Then Solder in R9 1kὨ resistor next to the motor driver board and then add a 2 or 3mm indicator LED next to R9. The long lead on the LED (the +) should be the one furthest away from R9 and closest to the word LED on the board
+Then Solder in R9 1kὨ resistor next to the motor driver board and then add a 2 or 3mm indicator LED next to R9. The long lead on the LED (the +) should be the one furthest away from R9 and closest to the word LED on the board<br />
+![](images/motordriverboard.jpg)
+![](images/blank.jpg )
 ![](images/r9andled.jpg)
 
 11. Make up a PP6 battery connector lead with a 3 pin connector at the end with positive going to the middle pin and negative to the two end pins.
