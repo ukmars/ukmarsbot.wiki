@@ -5,7 +5,7 @@
 1. [ ] [Getting Started](Getting-Started)
 
 **Building Guide**
-1. [ ] [Tools and Materials](Tools-And-Materials)
+1. [x] [Tools and Materials](Tools-And-Materials)
 1. [x] [Assemble the main board](Assemble-Main-Board)
 1. [x] [Assemble the basic line sensor](Assemble-Basic-Line-Sensor)
 1. [ ] [Assemble the basic wall sensor](Assemble-Basic-Wall-Sensor)
