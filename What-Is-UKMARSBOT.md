@@ -2,7 +2,8 @@
 ## A simple beginner's multi purpose robot platform
 Using inexpensive, readily available materials, components and techniques, UKMARS has created a basic robot design that can be used in a variety of common contests such as line following, wall following, drag race and mini-sumo.
 
-<span style="text-align:center">![](images/ukmarsbot.jpg)</span>
+<span style="display:block;text-align:center">![](images/ukmarsbot.jpg)</span>
+
 
 Processor power is provided by the Arduino Nano board because it is very cheap and widely available. There is a huge range of sample code available for almost any purpose and support is easily found online. The Arduino software can be installed on any computer and is free.
 ## Coding
