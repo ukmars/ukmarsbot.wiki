@@ -29,6 +29,7 @@
 
 **Developer Notes**
 1. [ ] [Arduino](Arduino)
+1. [x] [Pin Assignments](Pin-Assignments)
 1. [ ] [Encoders](Encoders)
 1. [ ] [Function selector](Function-Selector)
 1. [ ] [Serial over Bluetooth](Serial-Bluetooth)
