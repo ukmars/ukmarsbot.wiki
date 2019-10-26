@@ -11,7 +11,7 @@
 1. [ ] [Assemble the basic wall sensor](Assemble-Basic-Wall-Sensor)
 1. [ ] [Choosing motors](Choosing-Motors)
 1. [ ] [Choosing batteries](Choosing-Batteries)
-1. [ ] [Mounting the motors](Mounting-Motors)
+1. [x] [Mounting the motors](Mounting-Motors)
 1. [ ] [Mounting sensor boards](Mounting-Sensors)
 1. [x] [Mounting the battery](Mounting-Batteries)
 
