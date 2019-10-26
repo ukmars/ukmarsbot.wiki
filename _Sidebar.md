@@ -13,7 +13,7 @@
 1. [ ] [Choosing batteries](Choosing-Batteries)
 1. [ ] [Mounting the motors](Mounting-Motors)
 1. [ ] [Mounting sensor boards](Mounting-Sensors)
-1. [ ] [Mounting the battery](Mounting-Batteries)
+1. [x] [Mounting the battery](Mounting-Batteries)
 
 **Reference Pages**
 1. [ ] [Main board](Main-Board)
