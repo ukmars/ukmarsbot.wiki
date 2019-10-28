@@ -10,7 +10,7 @@
 1. [x] [Assemble the basic line sensor](Assemble-Basic-Line-Sensor)
 1. [ ] [Assemble the basic wall sensor](Assemble-Basic-Wall-Sensor)
 1. [x] [Choosing motors](Choosing-Motors)
-1. [ ] [Choosing batteries](Choosing-Batteries)
+1. [x] [Choosing batteries](Choosing-Batteries)
 1. [x] [Mounting the motors](Mounting-Motors)
 1. [ ] [Mounting sensor boards](Mounting-Sensors)
 1. [x] [Mounting the battery](Mounting-Batteries)
