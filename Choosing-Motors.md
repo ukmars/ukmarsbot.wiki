@@ -1,4 +1,4 @@
-# UKMARSBOT assembly details:
+# UKMARSBOT Building Guide:
 
 ## Choosing Motors
 The robot is designed to use two N20 12mm micro gearmotors. These are widely available on Ebay and electronics and hobby robotics sites from £5 to £20 each.
