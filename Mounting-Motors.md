@@ -1,7 +1,7 @@
 # UKMARSBOT assembly details:
 
 ## Mounting the Motors
-1. For wheels of up to 32mm diameter the motors are mounted so that the wheel on the motor’s D shaft fits into the cut out at the side of the man board. Two screws are inserted in the holes from the bottom of the board to connect with the nuts in the motor mounting brackets. Depending on the source of the brackets these may use M2, M2,5 or M3 screws. If your bracket uses M3 screws you will need to slightly enlarge the holes in the main PCB to make them fit. The motor bracket goes over the gearbox part of the motor as shown here.<br />
+1. For wheels of up to 32mm diameter the motors are mounted so that the wheel on the motor’s D shaft fits into the cut out at the side of the main board. Two screws are inserted in the holes from the bottom of the board to connect with the nuts in the motor mounting brackets. Depending on the source of the brackets these may use M2, M2,5 or M3 screws. If your bracket uses M3 screws you will need to slightly enlarge the holes in the main PCB to make them fit. The motor bracket goes over the gearbox part of the motor as shown here.<br />
 ![](images/motormount1.jpg)<br />
 
 2. If using motors with extended shafts, there should still be a few millimetres between the extended shafts of the 2 motors. This allows enough space for magnetic encoders to be fitted to the shafts.<br />
