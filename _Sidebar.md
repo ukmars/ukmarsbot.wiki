@@ -9,11 +9,11 @@
 1. [x] [Assemble the main board](Assemble-Main-Board)
 1. [x] [Assemble the basic line sensor](Assemble-Basic-Line-Sensor)
 1. [ ] [Assemble the basic wall sensor](Assemble-Basic-Wall-Sensor)
+1. [ ] [Mounting sensor boards](Mounting-Sensors)
 1. [x] [Choosing motors](Choosing-Motors)
 1. [ ] [Fitting Encoders](Fitting-Encoders)
 1. [x] [Mounting the motors](Mounting-Motors)
 1. [x] [Choosing batteries](Choosing-Batteries)
-1. [ ] [Mounting sensor boards](Mounting-Sensors)
 1. [x] [Mounting the battery](Mounting-Batteries)
 
 **Reference Pages**
