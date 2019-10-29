@@ -4,11 +4,11 @@ DC motors like those used on the UKMARSBOT are very common and apparently simple
 
 ## DC Motors
 
-DC (Direct Current) motors aget their name from the fact that they are driven from a DC power supply like a battery. Motors used in small robots and toys operate from quite low voltages. Typically up to 12 Volts or maybe 24 Volts. The motors used in UKMARSBOT are rated for continuous voltages of 6 Volts. They can be driven from higher voltages for short periods of time but to do so for very long will, at best, shorten the life of the motors and may cause it to fail completely very quickly.
+DC (Direct Current) motors a get their name from the fact that they are driven from a DC power supply like a battery. Motors used in small robots and toys operate from quite low voltages. Typically up to 12 Volts or maybe 24 Volts. The motors used in UKMARSBOT are rated for continuous voltages of 6 Volts. They can be driven from higher voltages for short periods of time but to do so for very long will, at best, shorten the life of the motors and may cause it to fail completely very quickly.
 
 The first thing to note about DC motors is that the speed at which they turn is proportional to the voltage applied to the terminals. If there is no friction or other losses, the motor will turn twice as fast with 6 Volts applied as it would with only 3 Volts applied. Real motors and real systems have losses and so it may be that the actual relationship is less linear. Also, it may be that the motor will not even begin to turn until some minimum voltage is applied - possibly even as much as 0.5 Volts or more.
 
-Another key feature is that the motor cannot respond instantaneously to changes in applied voltage. This is partly because of the nature of the electrical windings in the motor but mostly because of the intertia of the motor and whatever it is attached to. You probably know all about inertia. It is the reluctance of something to start moving or to change speed once it is moving. On a bicycle for example it takes a good push to get you moving but then only relatively little effort to keep you moving. On the flat anyway. For an electric motor attached to a robot, once the voltage is applied to the motor, it will take some time for it to get up to speed - to accelerate. A large robot and a small voltage will mean it takes a lot longer than with a small robot and a large voltage. For best acceleration and highest final speed, robots  need to be a light as possible. Even a very light robot with a large motor and big battery may take quite some time to get up to its top speed - perhaps a second or so. Not long for you but ages for a computer.
+Another key feature is that the motor cannot respond instantaneously to changes in applied voltage. This is partly because of the nature of the electrical windings in the motor but mostly because of the inertia of the motor and whatever it is attached to. You probably know all about inertia. It is the reluctance of something to start moving or to change speed once it is moving. On a bicycle for example it takes a good push to get you moving but then only relatively little effort to keep you moving. On the flat anyway. For an electric motor attached to a robot, once the voltage is applied to the motor, it will take some time for it to get up to speed - to accelerate. A large robot and a small voltage will mean it takes a lot longer than with a small robot and a large voltage. For best acceleration and highest final speed, robots  need to be a light as possible. Even a very light robot with a large motor and big battery may take quite some time to get up to its top speed - perhaps a second or so. Not long for you but ages for a computer.
 
 ## Pulse Width Modulation
 
@@ -34,7 +34,3 @@ On the arduino there is a special instruction that can make a digital pin genera
 **duty** is a value in the range 0...255.
 
 The PWM signal generated on the pin will have a frequency of 490Hz by default. This is probably not high enough for the best control of small motors but it is worth trying. It is possible to change the frequency of the PWM signal but that will mean writing some custom code to implement a special version of analogWrite().
-
-
-
-
