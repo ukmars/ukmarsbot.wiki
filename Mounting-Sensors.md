@@ -8,4 +8,4 @@
 
 3. The M3 bolts can be metal or nylon
 
-4. Before fitting the sensor board you should add a skid to the front of the board, as it will be front heavy and we don't want the LED and phototransistors to be too close to the ground. An M3 bolt with a 5mm spacer though the central hole at the front of the robot will make the robot level if yo are using 32mm wheels. If you are using different sized wheels, adjust the bolt length and spacer size as necessary to get the ends of the lens on the central LED about 1cm from the ground.
+4. Before fitting the sensor board you should add a skid to the front of the board, as it will be front heavy and we don't want the LED and phototransistors to be too close to the ground. An M3 bolt with a 5mm spacer though the central hole at the front of the robot will make the robot level if you are using 32mm wheels. If you are using different sized wheels, adjust the bolt length and spacer size as necessary to get the ends of the lens on the central LED about 1cm from the ground.
