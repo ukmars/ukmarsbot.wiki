@@ -17,7 +17,7 @@
 1. [x] [Mounting the battery](Mounting-Batteries)
 
 **Reference Pages**
-1. [ ] [Main board](Main-Board)
+1. [x] [Main board](Main-Board)
 1. [ ] [Motor driver](Motor-Driver)
 1. [ ] [Line sensor basic](Line-Sensor-Basic)
 1. [ ] [Line sensor advanced](Line-Sensor-Advanced)
