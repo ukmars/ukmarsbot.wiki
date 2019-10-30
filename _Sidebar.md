@@ -19,7 +19,7 @@
 **Reference Pages**
 1. [x] [Main board](Main-Board)
 1. [x] [DC motors](Motor-Drive)
-1. [ ] [Line sensor basic](Line-Sensor-Basic)
+1. [x] [Line sensor basic](Line-Sensor-Basic)
 1. [ ] [Line sensor advanced](Line-Sensor-Advanced)
 1. [ ] [Wall sensor basic](Wall-Sensor-Basic)
 1. [ ] [Wall sensor advanced](Wall-Sensor-Advanced)
