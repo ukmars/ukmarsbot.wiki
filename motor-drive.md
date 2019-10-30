@@ -1,8 +1,8 @@
-## Motor Drive
+## DC Motors
 
 DC motors like those used on the UKMARSBOT are very common and apparently simple to drive. Apply a voltage to the terminals and the motor spins. Reverse the connections and the motor spins the other way. Higher voltages make the motor spin faster. What could be easier? Well, it will help to understand a little more about the motors and the way that computers can generate drive signals.
 
-## DC Motors
+## Using DC Motors
 
 DC (Direct Current) motors a get their name from the fact that they are driven from a DC power supply like a battery. Motors used in small robots and toys operate from quite low voltages. Typically up to 12 Volts or maybe 24 Volts. The motors used in UKMARSBOT are rated for continuous voltages of 6 Volts. They can be driven from higher voltages for short periods of time but to do so for very long will, at best, shorten the life of the motors and may cause it to fail completely very quickly.
 
