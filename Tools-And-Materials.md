@@ -4,9 +4,12 @@
 The robot is designed to be built with a limited set of tools.
 You will need the following:<br />
 1. A soldering iron with a small bit, plus solder
-2. A pair of side cutters for clipping component leads and wires to length
-3. Flat and cross head screwdrivers for tightening nuts and bolts
-4. A small pair of pliers for holding parts and nuts while being tightened
+2. A small pair of side cutters for clipping component leads and wires to length
+3. A small pair of pliers for holding parts and nuts while being tightened and optionally a long nosed pair. 
+4. Flat and cross head screwdrivers for tightening nuts and bolts
+5. A digital multi meter to measure voltages and resistance values. Typically available for about £5 on EBay<br />![](images/soldering-iron.jpg) ![](images/pliers.jpg)
+![](images/screwdrivers.jpg) ![](images/digital-meter.jpg)<br />
+
 
 ## Parts
 
