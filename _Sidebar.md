@@ -2,7 +2,7 @@
 
 1. [x] [Home](https://github.com/ukmars/ukmarsbot/wiki)
 1. [x] [What is UKMARSBOT?](What-Is-UKMARSBOT)
-1. [ ] [Getting Started](Getting-Started)
+1. [x] [Getting Started](Getting-Started)
 
 **Building Guide**
 1. [x] [Tools and Materials](Tools-And-Materials)
