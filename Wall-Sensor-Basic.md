@@ -9,7 +9,7 @@ The basic wall sensor circuit board for the robot implements a series of circuit
 2. This circuit shows the three phototransistors that are used to measure the light returning from the illuminated walls. Series resistors are used to limit the current flowing through the phototransistors which also affects the sensitivity of the detectors. Analogue values from the detectors are fed back to analogue inputs A0, A1, and A2 on the Arduino Nano. <br />
 ![](images/wall-detectors.jpg)<br />
 
-3. This circuit takes Nano digital outputs D6 and D11 and feeds them to 2 LEDs used as indicators. these could be used for instance to indicate whether particular detectors are seeing a wall or not.<br />
+3. This circuit takes Nano digital outputs D6 and D11 and feeds them to 2 LEDs used as indicators. These could be used for instance to indicate whether particular detectors are seeing a wall or not.<br />
 ![](images/wall-indicators.jpg)<br />
 
 4. This part of the circuit shows the connector that is used to pass the signals to and from the main board. It is designed so that it will line up with the connector on the main board. <br />
