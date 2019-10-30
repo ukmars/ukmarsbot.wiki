@@ -1,12 +1,10 @@
 # UKMARSBOT Developer Notes:
 
 ## Function Selector
-1. The robot has a four pole switch on it that can be used to select a program or function for the robot to perform. It also has a press button tactile switch that can be used in conjunction with the 4 pole switch as a user button.
- <br />
+1. The robot has a four pole switch on it that can be used to select a program or function for the robot to perform. It also has a press button tactile switch that can be used in conjunction with the 4 pole switch as a user button.<br />
 ![](images/switchs2s4.jpg)<br />
 
-2. The 4 pole switch is connected to resistors R2 to R5 so that the 4 switches short out different resistors that are wired in a series. As each of the resistors that are shorted out have a different value, the effect is to make a different analogue voltage appear on the function select pin of the Nano for each different 4 switch combination.
-<br />
+2. The 4 pole switch is connected to resistors R2 to R5 so that the 4 switches short out different resistors that are wired in a series. As each of the resistors that are shorted out have a different value, the effect is to make a different analogue voltage appear on the function select pin of the Nano for each different 4 switch combination.<br />
 ![](images/circuit-function-selector.jpg)<br />
 
 3. The user button is wired to connect the function select pin to 5 volts
