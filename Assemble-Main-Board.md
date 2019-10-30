@@ -27,9 +27,8 @@ Then put ceramic disc capacitor c1 in between the IC and resistor R8. You may ne
 ![](images/blank.jpg )
 ![](images/ceramiccapacitor.jpg )<br />
 
-5. Solder in the other 15 pin Arduino connector making sure it is fully seated and upright.
-<br />
-Then solder in the tactile switch S2 – It should only fit one way – and then the 4-way DIPs switch S4<br />
+5. Solder in the other 15 pin Arduino connector making sure it is fully seated and upright.<br />
+Then solder in the tactile switch S2 – It should only fit one way – and then the 4-way DIPs switch S4 <br />
 ![](images/second15way.jpg )
 ![](images/blank.jpg )
 ![](images/switchs2s4.jpg )
