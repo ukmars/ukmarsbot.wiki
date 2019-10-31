@@ -15,6 +15,12 @@ If you have an authentic Arduino Nano and you still cannot download programs, tr
 If this does not work with the Nano on the main robot PCB, take it out and with the USB cable connected try again. If it works with the Nano out of the board but not with it in it, the problem is almost certainly one with the soldering on the connector that holds the Arduino so check this thoroughly, especially for any shorts.<br />
 The example Blink program that you can get to from File - Examples - 01 Basics is a good one to use to test this as it should compile and load easily and you should be able to see the LED on the Nano flashing when it runs.
 
-### 2. More to be added here ....
+### 2. No power LED on the Nano when running from the battery and the USB cable is disconnected
+If the Nano power LED lights up when connected with the USB cable but not when just running from the battery, you have a power supply problem to the Nano. Check the battery voltage with a multi-meter and make sure that it is 6 volts or more. <br />
+Next check the battery connections to the board. The red positive lead should go to the middle one of the 3 holes on J4 and the black negative lead should go to one of the outside connections on J4. <br />
+Next look at the soldered connections on the on/off switch for any dry joints and that it is actually switched on. <br />
+Finally check that the battery polarity protection diode is the right way round. The grey line at the end of the diode should be closest to the Sparkfun motor driver board. If it is not, take it out and put it back in the other way round.
+
+### 3. More to be added here ....
 
 <br />
