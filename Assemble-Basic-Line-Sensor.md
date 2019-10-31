@@ -2,10 +2,10 @@
 
 ## Basic Line Sensor assembly
 
-This is the line sensor circuit board top and bottom:
-
-
-
+This is the line sensor circuit board top:
+![](images/line-sensor-top.jpg)<br />
+ and bottom:
+![](images/line-sensor-bottom.jpg)<br />
 
 #### BUILD SEQUENCE
 
