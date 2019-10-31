@@ -25,8 +25,8 @@
 1. [ ] [Wall sensor advanced](Wall-Sensor-Advanced)
 
 **Troubleshooting**
-1. [ ] [Initial tests](Initial-Tests)
-1. [ ] [Troubleshooting](Troubleshooting)
+1. [x] [Initial tests](Initial-Tests)
+1. [x] [Troubleshooting](Troubleshooting)
 
 **Developer Notes**
 1. [x] [Arduino](Arduino)
