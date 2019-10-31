@@ -21,8 +21,7 @@ Then the detector load resistors R3, R4 and R5.The value of these detector load 
 
 6. Add in emitter pulse transistor Q1. Correct orientation is essential. The transistor has a flat side which should be placed next to R6 on the PCB. This will ensue that the emitter, base and collector go correctly into the 3 holes marked e, b and c
 
-7. Next we need to add the sensor LEDs and phototransistors. There are 3 LEDs and 3 phototransistors. The 3 LEDS (LED3, 4 and 5) are mounted on the top of the board whilst the phototransistors (T1, T2 and T3) are all mounted on the other side of the PCB to the other components.
-<br />
+7. Next we need to add the sensor LEDs and phototransistors. There are 3 LEDs and 3 phototransistors. The 3 LEDS (LED3, 4 and 5) are mounted on the top of the board whilst the phototransistors (T1, T2 and T3) are all mounted on the other side of the PCB to the other components.<br />
 The 3 LEDs are soldered in with their long leads (+ve) towards the front of the board marked a.  Once they are soldered in, put 5v and Gnd on the relevant connector pins and 5v on D12 to check that they all light up.
 
 8. Next put in the 3 phototransistors on the bottom of the board but soldered on the top. If using the BPW96B these go with their long lead (the emitter) towards the back of the board marked E. If using another phototransistor check from the datasheet which lead is the emitter and orient them accordingly.
