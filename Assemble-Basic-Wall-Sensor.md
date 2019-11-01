@@ -44,7 +44,7 @@ The 3 LEDs are soldered in with their long leads (+ve) towards the front of the 
 
 9. The sensor board is fixed to the main PCB with two M3 screws with a 10mm spacer between the main PCB and the sensor board, with the nuts on top.  These M3 screws go through the front set of two holes in the main PCB from the bottom.
 
-Here are some views of an assembled board mounted to the robot:
+Here are some views of an assembled board mounted to the robot. This one uses short DuPont leads and pin headers instead of soldering the wires to the board:
 
 ![](images/wall-sensor-isometric.png)<br />
 
