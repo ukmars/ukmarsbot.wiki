@@ -28,6 +28,7 @@ Pin Headers – J1 - 14 way single row for sensors, J2,J3 – 6 way single row f
 Battery connector lead – PP3 9V battery connector lead - Rapid-online Order code: 18-0546<br />
 
 2. Line Following Sensor<br />
+Two Options: a) the IR version, b) the visible light version<br />
 UKMARS Line Sensor PCB<br />
 Resistors – R1, R8, R9 390Ὠ; R2 10KὨ; R3, R4, R5 68Ὠ; R6, R7, R10, R11 4.7K Ὠ<br />
 Transistor – BC337-40 Bipolar NPN transistor- Rapid-online Order code: 50-3113 or  PN2222ABU NPN Transistor - Rapid-online Order code: 81-0257<br />
@@ -36,7 +37,7 @@ High brightness LED Option a) 3 x Osram SFH409. Option b) 3 x Truopto OSHR3131A-
 Phototransistor – Option a) 4 x Osram SFH309FA. Option b) 4 x Vishay BPW85C 3mm - Farnell part no 104-5380<br />
 
 3. Wall Following Sensor<br />
-2 Options: a) the IR version, b) the visible light version<br />
+Two Options: a) the IR version, b) the visible light version<br />
 UKMARS Line Sensor PCB<br />
 Resistors Option a) R1, R2 390Ὠ; R3, R4, R5 1.8kὨ; R6 390Ὠ; R7 10KὨ; R9, R10, R11 33Ὠ; <br />
 Resistors Option b) R1, R2 390Ὠ; R3, R4, R5 1.0kὨ; R6 390Ὠ; R7 10KὨ; R9, R10, R11 10Ὠ; <br />
