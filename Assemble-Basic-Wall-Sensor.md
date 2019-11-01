@@ -15,10 +15,8 @@ There are two options for this sensor: The first using infra red (IR) invisible 
 
 #### BUILD SEQUENCE
 
-Before completing steps 1-6, study this picture of an assembled board so that you can see the orientation of the parts:
-
+Before completing steps 1-6, study this picture of an assembled board so that you can see the orientation of the parts: Note that the part values shown on the PCB are those for the IR version of the board.<br />
 >![](images/wall-sensor-whole.png)<br />
-
 
 1. Solder in emitter load resistors R9, R10, and R11 – (IR version all 33Ὠ, Visible light version 10Ὠ)
 Then the detector load resistors R3, R4 and R5.The value of these detector load resistors depends on the photo transistors being used as detectors. If using the BPW96B phototransistor use these 3 resistors (IR version 1.8KὨ, visible light version 1KὨ.)
@@ -47,8 +45,6 @@ The 3 LEDs are soldered in with their long leads (+ve) towards the front of the 
 
 9. The sensor board is fixed to the main PCB with two M3 screws with a 10mm spacer between the main PCB and the sensor board, with the nuts on top.  These M3 screws go through the front set of two holes in the main PCB from the bottom.
 
-Here are some views of an assembled board mounted to the robot. This one uses short DuPont leads and pin headers instead of soldering the wires to the board:
-
+Here are some views of an assembled board mounted to the robot. This one uses short DuPont leads and pin headers instead of soldering the wires to the board:<br />
 ![](images/wall-sensor-isometric.png)<br />
-
 ![](images/wall-sensor-front.png)<br />
