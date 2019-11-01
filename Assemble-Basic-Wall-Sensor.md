@@ -3,9 +3,12 @@
 ## Basic Wall Sensor assembly
 
 This is the wall sensor circuit board top:
->![](images/wall-sensor-top.jpg)<br />and bottom:
 
->![](images/wall-sensor-bottom.jpg)<br />
+![](images/wall-sensor-top.jpg)<br />
+
+and bottom:
+
+![](images/wall-sensor-bottom.jpg)<br />
 
 #### BUILD SEQUENCE
 
@@ -30,7 +33,7 @@ Then the detector load resistors R3, R4 and R5.The value of these detector load 
 
 7. Next we need to add the sensor LEDs and phototransistors. There are 3 LEDs and 3 phototransistors. The 3 LEDS (LED3, 4 and 5) are mounted on the top of the board whilst the phototransistors (T1, T2 and T3) are all mounted on the other side of the PCB to the other components.<br />
 The LEDs must be mounted *before* the phototransistors or you will not be able to access the pads. Take care to make the leads long enough so that the LED body will be flush with the edge of the board:<br />
->![](images/wall-sensor-above.png)<br />
+![](images/wall-sensor-above.png)<br />
 The 3 LEDs are soldered in with their long leads (+ve) towards the front of the board marked a.  Once they are soldered in, put 5v and Gnd on the relevant connector pins and 5v on D12 to check that they all light up.
 
 8. Next put in the 3 phototransistors on the bottom of the board but soldered on the top. If using the BPW96B these go with their long lead (the emitter) towards the back of the board marked E. If using another phototransistor check from the datasheet which lead is the emitter and orient them accordingly.<br />
@@ -43,6 +46,6 @@ The 3 LEDs are soldered in with their long leads (+ve) towards the front of the 
 
 Here are some views of an assembled board mounted to the robot:
 
->![](images/wall-sensor-isometric.png)<br />
+![](images/wall-sensor-isometric.png)<br />
 
->![](images/wall-sensor-front.png)<br />
+![](images/wall-sensor-front.png)<br />
