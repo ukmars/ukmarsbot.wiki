@@ -10,6 +10,9 @@ and bottom:
 
 ![](images/wall-sensor-bottom.jpg)<br />
 
+There are two options for this sensor: The first using infra red (IR) invisible light, and the second using visible light. Different LEDs and resistor values are used for the 2 options.<br />
+**WARNING:** If you look directly into any high power LED you could damage your eyesight. This is particularly true if you are using invisible infra-red light as the blink response of the eye is not triggered by infra-red. So if you have any concerns about this, or are building this wall sensor in an environment where you do not have full control of every item built (such as in school projects) you should go with option 2 and use the visible light LED. Even then, you should warn the builders not to look directly into the LEDs or point them at other persons.
+
 #### BUILD SEQUENCE
 
 Before completing steps 1-6, study this picture of an assembled board so that you can see the orientation of the parts:
@@ -17,10 +20,10 @@ Before completing steps 1-6, study this picture of an assembled board so that yo
 >![](images/wall-sensor-whole.png)<br />
 
 
-1. Solder in emitter load resistors R9, R10, and R11 – all 33 Ὠ
-Then the detector load resistors R3, R4 and R5.The value of these detector load resistors depends on the photo transistors being used as detectors. If using the BPW96B phototransistor then use three 1.8K Ὠ resistors.
+1. Solder in emitter load resistors R9, R10, and R11 – (IR version all 33Ὠ, Visible light version 10Ὠ)
+Then the detector load resistors R3, R4 and R5.The value of these detector load resistors depends on the photo transistors being used as detectors. If using the BPW96B phototransistor use these 3 resistors (IR version 1.8KὨ, visible light version 1KὨ.)
 
-2. Solder in resistors R6 390 Ὠ and R7 10K Ὠ that provide the biasing for the emitter pulse transistor.
+2. Solder in resistors R6 390 Ὠ and R7 10K Ὠ that provide the biasing for the emitter pulse transistor. (same for both versions)
 
 3. If you want to use the two indicator LEDs, solder in resistors R1 and R2 both 390 Ὠ. Before you confirm these values and solder them in, check that the resistance is suitable for the LEDs that you use for LED1 and LED2. Do this by putting one resistor in series with an LED with 5V across it to check that it lights up. If using a high efficiency LED you may be able to use a larger resister of up to 1KὨ
 
@@ -31,7 +34,7 @@ Then the detector load resistors R3, R4 and R5.The value of these detector load 
 6. Add in emitter pulse transistor Q1. Correct orientation is essential. The transistor has a flat side which should be placed next to R6 on the PCB. This will ensue that the emitter, base and collector go correctly into the 3 holes marked e, b and c
 
 
-7. Next we need to add the sensor LEDs and phototransistors. There are 3 LEDs and 3 phototransistors. The 3 LEDS (LED3, 4 and 5) are mounted on the top of the board whilst the phototransistors (T1, T2 and T3) are all mounted on the other side of the PCB to the other components.<br />
+7. Next we need to add the sensor LEDs and phototransistors. For the IR version the 3 LEDs are SFH4550. For the visible light version the 3 LEDS should be TLCR5800. The 3 phototransistors can be either BPW96B or BPW85C for both versions. The 3 LEDS (LED3, 4 and 5) are mounted on the top of the board whilst the phototransistors (T1, T2 and T3) are all mounted on the other side of the PCB to the other components.<br />
 The LEDs must be mounted *before* the phototransistors or you will not be able to access the pads. Take care to make the leads long enough so that the LED body will be flush with the edge of the board:<br />
 ![](images/wall-sensor-above.png)<br />
 The 3 LEDs are soldered in with their long leads (+ve) towards the front of the board marked a.  Once they are soldered in, put 5v and Gnd on the relevant connector pins and 5v on D12 to check that they all light up.
