@@ -33,4 +33,4 @@
 1. [x] [Pin Assignments](Pin-Assignments)
 1. [x] [Encoders](encoder-interrupts)
 1. [x] [Function selector](Function-Selector)
-1. [ ] [Serial over Bluetooth](Serial-Bluetooth)
+1. [x] [Serial over Bluetooth](Serial-Bluetooth)
