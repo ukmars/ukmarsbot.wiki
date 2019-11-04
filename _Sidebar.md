@@ -22,7 +22,7 @@
 1. [x] [Line sensor basic](Line-Sensor-Basic)
 1. [ ] [Line sensor advanced](Line-Sensor-Advanced)
 1. [x] [Wall sensor basic](Wall-Sensor-Basic)
-1. [ ] [Wall sensor advanced](Wall-Sensor-Advanced)
+1. [x] [Wall sensor advanced](Wall-Sensor-Advanced)
 
 **Troubleshooting**
 1. [x] [Initial tests](Initial-Tests)
