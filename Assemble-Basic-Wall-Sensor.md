@@ -18,7 +18,7 @@ There are two options for this sensor: The first using infra red (IR) invisible 
 Before completing steps 1-6, study this picture of an assembled board so that you can see the orientation of the parts: Note that the part values shown on the PCB are those for the IR version of the board.<br />
 >![](images/wall-sensor-whole.png)<br />
 
-1. Solder in emitter load resistors R8, R9, R10, and R11 – (IR version all 33Ὠ, Visible light version 10Ὠ)
+1. Solder in emitter charge resistor, R8 (33Ὠ) and the current limit resistors R9, R10, and R11 – (IR version all , Visible light version 10Ὠ)
 Then the detector load resistors R3, R4 and R5.The value of these detector load resistors depends on the photo transistors being used as detectors. If using the BPW96B phototransistor use these 3 resistors (IR version 1.8KὨ, visible light version 1KὨ.)
 
 2. Solder in resistors R6 390 Ὠ and R7 10K Ὠ that provide the biasing for the emitter pulse transistor. (same for both versions).
