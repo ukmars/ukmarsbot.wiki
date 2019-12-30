@@ -39,8 +39,8 @@ Phototransistor – Option a) 4 x Osram SFH309FA. Option b) 4 x Vishay BPW85C 3m
 3. Wall Following Sensor<br />
 Two Options: a) the IR version, b) the visible light version<br />
 UKMARS Line Sensor PCB<br />
-Resistors Option a) R1, R2 390Ὠ; R3, R4, R5 1.8kὨ; R6 390Ὠ; R7 10KὨ; R9, R10, R11 33Ὠ; <br />
-Resistors Option b) R1, R2 390Ὠ; R3, R4, R5 1.0kὨ; R6 390Ὠ; R7 10KὨ; R9, R10, R11 10Ὠ; <br />
+Resistors Option a) R1, R2 390Ὠ; R3, R4, R5 1.8kὨ; R6 390Ὠ; R7 10KὨ; R8 33Ὠ; R9, R10, R11 33Ὠ; <br />
+Resistors Option b) R1, R2 390Ὠ; R3, R4, R5 1.0kὨ; R6 390Ὠ; R7 10KὨ; R8 33Ὠ; R9, R10, R11 10Ὠ; <br />
 Transistor – BC337-40 Bipolar NPN transistor- Rapid-online Order code: 50-3113 or  PN2222ABU NPN Transistor - Rapid-online Order code: 81-0257<br />
 Capacitor – C1 100µF electrolytic - Rapid-online Order code: 11-3508<br />
 High brightness LED Option a) 3 x Osram SFH4550 5mm Option b) 3 x Vishay TLCR5800 5mm <br />
