@@ -18,10 +18,10 @@ There are two options for this sensor: The first using infra red (IR) invisible 
 Before completing steps 1-6, study this picture of an assembled board so that you can see the orientation of the parts: Note that the part values shown on the PCB are those for the IR version of the board.<br />
 >![](images/wall-sensor-whole.png)<br />
 
-1. Solder in emitter load resistors R9, R10, and R11 – (IR version all 33Ὠ, Visible light version 10Ὠ)
+1. Solder in emitter charge resistor, R8 (33Ὠ) and the current limit resistors R9, R10, and R11 – (IR version all , Visible light version 10Ὠ)
 Then the detector load resistors R3, R4 and R5.The value of these detector load resistors depends on the photo transistors being used as detectors. If using the BPW96B phototransistor use these 3 resistors (IR version 1.8KὨ, visible light version 1KὨ.)
 
-2. Solder in resistors R6 390 Ὠ and R7 10K Ὠ that provide the biasing for the emitter pulse transistor. (same for both versions)
+2. Solder in resistors R6 390 Ὠ and R7 10K Ὠ that provide the biasing for the emitter pulse transistor. (same for both versions).
 
 3. If you want to use the two indicator LEDs, solder in resistors R1 and R2 both 390 Ὠ. Before you confirm these values and solder them in, check that the resistance is suitable for the LEDs that you use for LED1 and LED2. Do this by putting one resistor in series with an LED with 5V across it to check that it lights up. If using a high efficiency LED you may be able to use a larger resister of up to 1KὨ
 
@@ -41,7 +41,7 @@ The 3 LEDs are soldered in with their long leads (+ve) towards the front of the 
 ![](images/wall-sensor-below.png)<br />
 **IMPORTANT**: The leads on the phototransistors must be left long so that the device ends up flush with the edge of the PCB
 
-8. Twelve of the 14 holes of connector J1 on the sensor board now need to be attached to a 12 core multi-way wire or by 12 connector leads to the sensor socket on the main board. You do not use the 3.3v and 5v connection at the end marked J1. These will plug in via whatever connectors you use into the group of 12 adjacent pins marked from 5v through to GND on the main PCB. The easiest solution is to use 6 Female to Female Dupont connector leads cut in half with the cut end soldered into the sensor board so that the 12 female ends plug into the Pin header on the board.
+8. Eight of the 14 holes of connector J1 on the sensor board now need to be attached to an 8 core multi-way wire or by 8 connector leads to the sensor socket on the main board. The pins are conencted from the end marked J1 (5V to A2). These will plug in via whatever connectors you use into the corresponding group of 8 adjacent pins marked from 5V through to A2 on the main PCB. The easiest solution is to use  Female to Female Dupont connector leads cut in half with the cut end soldered into the sensor board so that the 10 female ends plug into the Pin header on the board.
 
 9. The sensor board is fixed to the main PCB with two M3 screws with a 10mm spacer between the main PCB and the sensor board, with the nuts on top.  These M3 screws go through the front set of two holes in the main PCB from the bottom.
 
