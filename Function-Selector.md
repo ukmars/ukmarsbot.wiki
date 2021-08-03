@@ -11,6 +11,8 @@
 
 4. By reading the function select pin as an analogue voltage we can distinguish 16 different analogue voltages for each combination of settings of the 4 pole switch, plus one extra value when the user button is pressed.
 
-5. To write the program for this, you should make a test program to continuously read the analogue value of the function select pin and write it to the serial monitor. Then cycle the switches through each of the 16 combinations in sequence from 0000 to 1111, noting the value returned against each. Then write some code that tests for the mid-point values between the values noted earlier and returns a function value number in the corresponding range 0 to 15
+5. You should note that, although the switches are labelled 1 to 4, there is no guarantee that the actual switch device is mounted any particular way round or that the device you have used is numbered in exactly the same way. As far as the code is concerned the switch value is returned as a binary value with the least significant bit corresponding to the switch closest to the centre of the robot. Normally, the switches would be closed when pushed to the front of the robot and open when pushed to the rear of the robot. In that case, all the switches forward would return the value 15 and all the switches to the rear would return zero. If only the outermost switch is pushed forward, the returned value would be 8.
 
-6. If the value returned is close to the maximum value of 1023 then return a value showing that the user button has been pressed
+6. To write the program for this, you should make a test program to continuously read the analogue value of the function select pin and write it to the serial monitor. Then cycle the switches through each of the 16 combinations in sequence from 0000 to 1111, noting the value returned against each. Then write some code that tests for the mid-point values between the values noted earlier and returns a function value number in the corresponding range 0 to 15
+
+7. If the value returned is close to the maximum value of 1023 then return a value showing that the user button has been pressed
