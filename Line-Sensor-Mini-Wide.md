@@ -1,4 +1,5 @@
 # Half Size Mini Wide Line Sensor assembly
+By Chris Balmforth, UKMARS
 
 These are the instructions for the UKMARS half size mini wide line follower board. This board places the side marker sensors at the optimum point for picking up side markers on the half size track, and moves the line sensors back closer to the centre of rotation of the robot. These changes require the sensors to operate through slots in the main pcb so this board will only work with main board v1.3 or later. It also gives the user the choice of fitting four line sensors instead of two, allowing the robot to correct for larger errors before losing the line altogether. This requires a total of five emitters instead of three, so the emitter firing circuit uses two transistors and a larger electrolytic capacitor than the standard half size sensor board. This board is designed to plug directly onto the v1.3 UKMARS main board. 
 
