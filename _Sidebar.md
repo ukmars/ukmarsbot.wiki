@@ -7,6 +7,7 @@
 **Building Guide**
 1. [x] [Tools and Materials](Tools-And-Materials)
 1. [x] [Assemble the main board](Assemble-Main-Board)
+1. [x] [Addendum for V1.3a main board](Assemble-Main-Board-V1.3a)
 1. [x] [Assemble the basic line sensor](Assemble-Basic-Line-Sensor)
 1. [x] [Assemble the basic wall sensor](Assemble-Basic-Wall-Sensor)
 1. [x] [Mounting sensor boards](Mounting-Sensors)
