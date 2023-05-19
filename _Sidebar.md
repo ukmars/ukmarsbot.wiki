@@ -9,6 +9,7 @@
 1. [x] [Assemble the main board](Assemble-Main-Board)
 1. [x] [Addendum for V1.3a main board](Assemble-Main-Board-V1.3a)
 1. [x] [Assemble the basic line sensor](Assemble-Basic-Line-Sensor)
+1. [x] [Assemble the mini wide line sensor board](Line-Sensor-Mini-Wide)
 1. [x] [Assemble the basic wall sensor](Assemble-Basic-Wall-Sensor)
 1. [x] [Mounting sensor boards](Mounting-Sensors)
 1. [x] [Choosing motors](Choosing-Motors)
@@ -21,7 +22,7 @@
 1. [x] [Main board](Main-Board)
 1. [x] [DC motors](Motor-Drive)
 1. [x] [Line sensor basic](Line-Sensor-Basic)
-1. [ ] [Line sensor advanced](Line-Sensor-Advanced)
+1. [x] [Line sensor advanced](Line-Sensor-Advanced)
 1. [x] [Wall sensor basic](Wall-Sensor-Basic)
 1. [x] [Wall sensor advanced](Wall-Sensor-Advanced)
 
